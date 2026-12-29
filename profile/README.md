@@ -1,7 +1,15 @@
-<picture><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/banner.svg" alt="QS Tech. Technology for ports, logistics and energy." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/banner-light.svg" alt="QS Tech" width="100%"></picture>
 
-<picture><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/fanar.svg" alt="FANAR, port management platform, live at Shinas Port" width="100%"></picture>
+**QS Tech LLC** is the technology company of QS Group, Sultanate of Oman.
 
-<picture><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/website.svg" alt="FANAR website, in English and Arabic" width="50%"></picture><picture><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/design.svg" alt="FANAR design, interactive prototype" width="50%"></picture>
+### Projects
 
-<p align="center"><a href="mailto:info@qstech.om"><b>info@qstech.om</b></a></p>
+| Project | Description |
+|:---|:---|
+| **FANAR** | Port management platform. Live at Shinas Port since 2024. |
+| **FANAR Website** | Public website in English and Arabic |
+| **FANAR Design** | Interactive interface prototype |
+
+### Contact
+
+[info@qstech.om](mailto:info@qstech.om)
