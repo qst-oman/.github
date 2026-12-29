@@ -19,14 +19,6 @@
 | **Reporting** | Dashboards, management reports and data exports |
 
 <table>
-<tr><td colspan="2"><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/screen-declarations.png" alt="FANAR declarations screen listing an arriving vessel" width="100%"><br><b>Declarations</b>: every vessel call, from arriving to departed</td></tr>
-<tr><td width="50%"><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/screen-timings.png" alt="FANAR arrival timings screen" width="100%"><br><b>Timings</b>: arrival, work and departure times</td>
-<td width="50%"><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/screen-cargo.png" alt="FANAR inbound manifest and bill of lading screen" width="100%"><br><b>Cargo</b>: manifests and bills of lading</td></tr>
-</table>
-
-<sub>Screens show demo data.</sub>
-
-<table>
 <tr><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/website-dark.svg"><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/website-light.svg" alt="Website in English and Arabic" width="100%"></picture><br><b>FANAR Website</b><br>Public website for FANAR, in English and Arabic</td>
 <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/design-dark.svg"><img src="https://raw.githubusercontent.com/qst-oman/.github/main/profile/assets/design-light.svg" alt="Interface prototype" width="100%"></picture><br><b>FANAR Design</b><br>Interactive prototype for the FANAR interface</td></tr>
 </table>
